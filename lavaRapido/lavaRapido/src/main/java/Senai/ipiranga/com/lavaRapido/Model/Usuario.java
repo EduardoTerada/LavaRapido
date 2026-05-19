@@ -17,10 +17,12 @@ import jakarta.persistence.Table;
 public class Usuario {
 	@Id
 	@GeneratedValue(strategy = GenerationType.IDENTITY)
-	private long idCliente;
+	private long idCliente; 
 	private String nome;
-	private String endereço;
+	private String endereco;
 	private String telefone;
+	private String usuario;
+	private String senha;
 	
 
 
@@ -60,15 +62,15 @@ public class Usuario {
 
 
 
-	public String getEndereço() {
-		return endereço;
+	public String getEndereco() {
+		return endereco;
 	}
 
 
 
 
-	public void setEndereço(String endereço) {
-		this.endereço = endereço;
+	public void setEndereco(String endereco) {
+		this.endereco = endereco;
 	}
 
 
@@ -85,7 +87,28 @@ public class Usuario {
 		this.telefone = telefone;
 	}
 
+	
+	public String getSenha() {
+		return senha;
+	}
 
+
+
+
+	public void setSenha(String senha) {
+		this.senha = senha;
+	}
+	
+	public String getUsuario() {
+		return usuario;
+	}
+
+
+
+
+	public void setUsuario(String usuario) {
+		this.usuario = usuario;
+	}
 
 
 	public List<Veiculos> getVeiculos() {

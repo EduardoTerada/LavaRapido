@@ -21,11 +21,14 @@ public class UsuarioLogin {
 	private String token;
 	private String foto;
 	private String tipo;
+	private String telefone;
+	private String endereco;
 	
-	public long getId() {
+	
+	public long getIdCliente() {
 		return idCliente;
 	}
-	public void setId(long idCliente) {
+	public void setIdCliente(long idCliente) {
 		this.idCliente = idCliente;
 	}
 	public String getNome() {
@@ -65,8 +68,19 @@ public class UsuarioLogin {
 		this.tipo = tipo;
 	}
  
+	public String getTelefone() {
+		return telefone;
+	}
+	public void setTelefone(String telefone) {
+		this.telefone = telefone;
+	}
+		
+	public String getEndereco() {
+		return endereco;
+	}
 	
+	public void setEndereco(String endereco) {
+		this.endereco = endereco;
 	
-	
-
+	}
 }
