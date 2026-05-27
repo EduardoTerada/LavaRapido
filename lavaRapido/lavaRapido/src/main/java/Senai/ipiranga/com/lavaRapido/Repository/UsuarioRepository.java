@@ -12,9 +12,9 @@ import SENAI.ipiranga.com.lavaRapido.Model.Usuario;
 
 public interface UsuarioRepository extends JpaRepository <Usuario,Long>{
 
-	public List<Usuario>FindAllByNomeContainingIgnoreCase(String nome);
-	public Optional<Usuario>FindByUsuarioAndSenha(String usuario,String senha);
-	public Optional<Usuario>FindByUsuario(String Usuario);
+	public List<Usuario> findByNomeContainingIgnoreCase(String nome);
+	public Optional<Usuario> findByUsuarioAndSenha(String usuario, String senha);
+	public Optional<Usuario> findByUsuario(String usuario);
 	
 
 }

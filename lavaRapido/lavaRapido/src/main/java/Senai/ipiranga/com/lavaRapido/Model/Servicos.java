@@ -24,7 +24,8 @@ public class Servicos {
 	private long idVeiculo;	
 	private double valor;
 	private Date agendamento;
-	private String descricaoServico;
+	private String descricao;
+	private String nome;
 	
 	@Temporal(TemporalType.TIMESTAMP)
 	private Date data =new java.sql.Date(System.currentTimeMillis());
@@ -69,12 +70,12 @@ public class Servicos {
 		this.agendamento = agendamento;
 	}
 
-	public String getDescricaoServico() {
-		return descricaoServico;
+	public String getDescricao() {
+		return descricao;
 	}
 
-	public void setDescricaoServico(String descricaoServico) {
-		this.descricaoServico = descricaoServico;
+	public void setDescricao(String descricao) {
+		this.descricao = descricao;
 	}
 
 	public Date getData() {
@@ -101,7 +102,13 @@ public class Servicos {
 		this.veiculo = veiculo;
 	}
 
-	
+	public String getNome() {
+		return nome;
+	}
+
+	public void setNome(String nome) {
+		this.nome = nome;
+	}
 	
 	
 
