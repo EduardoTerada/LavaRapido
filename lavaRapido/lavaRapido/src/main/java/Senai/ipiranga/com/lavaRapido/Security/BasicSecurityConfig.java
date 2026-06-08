@@ -43,10 +43,10 @@ public class BasicSecurityConfig {
 				.requestMatchers("/usuario/logar").permitAll()
 				.requestMatchers("/usuario/cadastrar").permitAll()
 				.requestMatchers("/usuario/{id}").permitAll()
-				.requestMatchers("/tema").permitAll()
-				.requestMatchers("/tema/{id}").permitAll()
-				.requestMatchers("/postagem").permitAll()
-				.requestMatchers("/postagem/{id}").permitAll()
+				.requestMatchers("/servicos").permitAll()
+				.requestMatchers("/servicos/{id}").permitAll()
+				.requestMatchers("/veiculos").permitAll()
+				.requestMatchers("/veiculos/{id}").permitAll()
 				.anyRequest().authenticated());
 		
 		http.httpBasic(basic->{});
