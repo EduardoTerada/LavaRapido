@@ -10,9 +10,10 @@ import SENAI.ipiranga.com.lavaRapido.Model.Veiculos;
 @Repository
 
 public interface VeiculosRepository extends JpaRepository<Veiculos, Long>{
-	    public List<Veiculos> findByIdVeiculoContainingIgnoreCase(Long IdVeiculo);
+	    public List<Veiculos> findByIdVeiculo(Long IdVeiculo);
 		public List<Veiculos> findByusuariosContainingIgnoreCase(String usuarios);
 		public List<Veiculos> findByplacaContainingIgnoreCase(String placa);
 		public List<Veiculos> findByModeloContainingIgnoreCase(String modelo);
+		
 		
 	}

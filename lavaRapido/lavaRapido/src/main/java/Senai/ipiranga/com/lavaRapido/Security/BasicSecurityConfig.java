@@ -10,6 +10,7 @@ import org.springframework.security.crypto.bcrypt.BCryptPasswordEncoder;
 import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.security.web.SecurityFilterChain;
 import org.springframework.security.config.http.SessionCreationPolicy;
+import org.springframework.security.core.userdetails.UserDetailsService;
 
 @EnableWebSecurity
 @Configuration
@@ -42,11 +43,14 @@ public class BasicSecurityConfig {
 		.authorizeHttpRequests(auth -> auth
 				.requestMatchers("/usuario/logar").permitAll()
 				.requestMatchers("/usuario/cadastrar").permitAll()
+				.requestMatchers("/usuario").permitAll()
 				.requestMatchers("/usuario/{id}").permitAll()
-				.requestMatchers("/servicos").permitAll()
-				.requestMatchers("/servicos/{id}").permitAll()
-				.requestMatchers("/veiculos").permitAll()
-				.requestMatchers("/veiculos/{id}").permitAll()
+				.requestMatchers("/veiculo").permitAll()
+				.requestMatchers("/veiculo/descricao/{descricao}").permitAll()
+				.requestMatchers("/veiculo/{id}").permitAll()
+				.requestMatchers("/veiculo").permitAll()
+				.requestMatchers("/veiculo/titulo/{titulo}").permitAll()
+				.requestMatchers("/veiculo/{id}").permitAll()
 				.anyRequest().authenticated());
 		
 		http.httpBasic(basic->{});
